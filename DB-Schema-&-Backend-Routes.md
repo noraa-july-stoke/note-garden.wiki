@@ -25,38 +25,50 @@ Logs in a user
 DELETE /api/auth/
 
 Logs out a user
-Systems
-GET /api/systems/
 
-Returns the information for all systems
-POST /api/systems/
 
-Creates a new system
-GET /api/systems/:id
+Notes
 
-Returns the information for one system
-DELETE /api/systems/:id
+GET /api/notes/:user_id
+Returns all notes by user_id (notes are private by default, so there is no all_notes route)
 
-Deletes a system
-Characters
-GET /api/characters/
 
-Returns the information for all characters
-POST /api/characters/
+POST /api/notes/
+Creates a new note
 
-Creates a new character
-GET /api/characters/:id
 
-Returns the information for one character
-PUT /api/characters/:id
+GET /api/notes/:noteId
+Returns the information for one note
 
-Edits the information for one character
-DELETE /api/characters/:id
 
-Deletes a character
-POST /api/characters/:id/comments/
 
-Creates a new comment for a specific character
+DELETE /api/notes/:noteId
+Deletes a note
+
+
+
+Notebooks
+
+
+GET /api/notebooks/:userId
+Returns the information for all notebooks that belong to a user
+
+POST /api/notebooks/
+Creates a new notebook
+
+
+
+GET /api/notebooks/:notebookId
+Returns the information for one notebook
+
+
+PUT /api/notebooks/:notebookId
+Edits the information for one notebooks
+
+
+DELETE /api/notebooks/:id
+Deletes a notebook
+
 Comments
 PUT /api/comments/:id
 
@@ -64,10 +76,3 @@ Edits a comment
 DELETE /api/comments/:id
 
 Deletes a comment
-Images
-POST /api/images/
-
-Creates a new image
-DELETE /api/images/:id
-
-Deletes an image
