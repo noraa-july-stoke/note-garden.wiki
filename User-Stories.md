@@ -75,7 +75,10 @@
 * As a logged in user, I want to be able to delete my Notebooks by clicking a Delete button associated with the Notebook anywhere that the Notebook appears.
   * When I'm on the `/notebooks`, `/notebooks/:id`, or `/users/:id/notebooks` pages:
     * I can click "Delete" to permanently delete a Notebook I have created
-      * So that I can delete unneeded notebooks
+      * So that I can delete unneeded notebooks. Notes inside the notebook will be moved to a "default" notebook. The default notebook
+        is the home for notes that havent been assigned a notebook yet. It will not be able to be deleted, however the individual notes
+        inside may be deleted.
+
 
 
 ## Notes
