@@ -4,9 +4,9 @@
 
 ## 2. - Notes
 
-## 3. - Pals
+## 3. - Pals (People who can see public notes)
 
-## 4. - Collaborators
+## 4. - Collaborators (people who share edit permissions on your notes)
 
 ## 5. - Reactions
 
